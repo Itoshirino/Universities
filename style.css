@@ -1,0 +1,142 @@
+.Loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  font-size: 28px;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.Loading span {
+  animation: loading 1.4s infinite ease-in-out;
+}
+
+.Loading span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.Loading span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.Loading span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes loading {
+  0% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-12px);
+  }
+  80% {
+    opacity: 0.3;
+    transform: translateY(0);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+.wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 50px auto;
+}
+
+.search {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.3s ease;
+  display: block;
+}
+
+.search:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 0 2px rgba(108, 99, 255, 0.2);
+}
+
+.none {
+  display: none;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: #f8f9fa; 
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eaeaea;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-5px) translateX(8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  border-color: #6c5ce7; 
+}
+
+.icon {
+  font-size: 32px;
+  color: #6c5ce7;
+  background: #f3f0ff;
+  padding: 12px;
+  border-radius: 50%;
+  margin-bottom: 16px;
+  display: inline-block;
+}
+
+.name {
+  font-size: 1.25rem;
+  color: #2d3436;
+  margin: 0 0 12px 0;
+  font-weight: 700;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #636e72;
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+.card p strong {
+  color: #2d3436;
+  font-weight: 600;
+}
+
+.web__pages {
+  display: inline-block;
+  margin-top: 10px;
+  color: #6c5ce7;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.web__pages:hover {
+  text-decoration: underline;
+}
